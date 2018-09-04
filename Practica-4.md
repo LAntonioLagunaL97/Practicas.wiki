@@ -62,8 +62,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Pract4
-{
+          namespace Pract4
+          {
     class SobreCarga
 
     {   string name;
@@ -99,8 +99,8 @@ funcionamiento debe parecer natural y acorde al operador utilizado.
 Realizar un programa en donde se muestre, con 3 ejemplos, el uso de la
 sobrecarga de operadores realizada.
 
-namespace Pract4
-{
+      namespace Pract4
+      {
     class Matriz
     {
         int[] n;
@@ -163,10 +163,9 @@ namespace Pract4
             }
         }
     }
-}
-
-namespace Pract4
-{
+    }
+    namespace Pract4
+    {
     class Program
     {
         static void Main(string[] args)
@@ -187,8 +186,8 @@ namespace Pract4
             c.print(c);
             Console.ReadKey();
         }
-    }
-}
+     }
+     }
 
 6. Bibliografía
  CEBALLOS SIERRA, Francisco Javier. Microsoft C#. Curso de
