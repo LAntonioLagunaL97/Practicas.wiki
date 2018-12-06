@@ -1,8 +1,12 @@
-Universidad Nacional Autónoma de México
-Facultad de Ingeniería
-Técnicas de Programación - Ingeniería Mecatrónica
-Clases y objetos
-No de práctica: 1
+***Universidad Nacional Autónoma de México***
+
+***Facultad de Ingeniería***
+
+***Técnicas de Programación - Ingeniería Mecatrónica***
+
+***Clases y objetos***
+
+***No de práctica: 1***
 
 Objetivos de aprendizaje
 
