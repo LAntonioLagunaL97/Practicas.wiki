@@ -1,3 +1,57 @@
+**Manejadores de eventos**
+*Objetivos de aprendizaje*
+I. Objetivos generales:
+Entender qué son los eventos, para qué sirven y cómo se manejan.
+
+II. Objetivos específicos:
+Definir la creación e invocación de eventos en una clase. Definir métodos en una clase para manejar eventos generados por otras clases.
+
+*I. Actividad x - Crear y manejar un evento*
+Haga una aplicación interactiva que permita ingresar valores desde un botón, un trackBar y un texbox de manera que cualquier cambio efectuado por alguno de estos tenga efecto en la herramienta que lo requiera. Solo muestre el código donde ingresa valores a su textbox tienen efecto en su trackbar.
+
+          private void textBox1_TextChanged(object sender, EventArgs e)
+               {
+            if (Convert.ToInt16(textBox1.Text) >= trackBar1.Minimum && Convert.ToInt16(textBox1.Text) <= 
+        trackBar1.Maximum)
+            {
+                trackBar1.Value = Convert.ToInt16(textBox1.Text);
+                cont = trackBar1.Value;
+                c.Add(cont);
+                if (cont < 4)
+                {
+                    pictureBox1.Image = Properties.Resources.si;
+                }
+            }
+            else
+            {
+                MessageBox.Show("Valor fuera del intervalo de [0,10]", "Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+         
+        }
+
+        private void textBox1_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (Char.IsDigit(e.KeyChar))
+            {
+                e.Handled = false;
+
+            }
+            else if (Char.IsControl(e.KeyChar))
+            {
+                e.Handled = false;
+            }
+            else if (Char.IsSeparator(e.KeyChar))
+            {
+                e.Handled = false;
+            }
+            else
+            {
+                e.Handled = true;
+            }
+          }
+
+
 **Practica 11**
 *Objetivo del cliente:*
 Desarrollar una herramienta que permita sumar y restar dos números. Desplegar el resultado en un campo de texto una vez que se presiona un boton.
