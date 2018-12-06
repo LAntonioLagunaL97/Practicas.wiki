@@ -1,3 +1,13 @@
+***Universidad Nacional Autónoma de México***
+
+***Facultad de Ingeniería***
+
+***Técnicas de Programación - Ingeniería Mecatrónica***
+
+***Colecciones***
+
+***No de práctica: 8***
+
 **Objetivos de aprendizaje**
 
 Objetivos generales: Entender el uso, creación y manejo de las colecciones
